@@ -17,8 +17,7 @@
 > autonomously versus only proposes for human confirmation.
 >
 > All content here uses **generic/sample data only**. No client names, company names, or
-> confidential/production information are included. Dates and timelines are placeholders —
-> update `[Timeline]` before publishing.
+> confidential/production information are included.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map answering "what is
 > this, how does it work, who's involved, what does it depend on" — with a recommended reading
@@ -115,8 +114,6 @@ conversational AI quality, cross-product dispute workflows, and anomaly detectio
   from Collection, Payout, Connected Banking, BBPS, Reseller, or YOBO
 - Collaborated on defining acceptance criteria and validating model outputs against quality
   standards prior to release
-
-**Timeline:** `[Add Duration]`
 
 ---
 
